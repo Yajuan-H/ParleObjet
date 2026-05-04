@@ -1,0 +1,69 @@
+# Misc
+*.log
+*.pyc
+*.swp
+.DS_Store
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Flutter / Dart
+.dart_tool/
+.pub/
+.pub-cache/
+build/
+coverage/
+
+# Env (IMPORTANT pour clés API)
+.env
+
+# Android
+/android/.gradle/
+/android/local.properties
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Flutter plugins
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Obfuscation / symbols
+app.*.symbols
+app.*.map.json# Misc
+*.log
+*.pyc
+*.swp
+.DS_Store
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Flutter / Dart
+.dart_tool/
+.pub/
+.pub-cache/
+build/
+coverage/
+
+# Env (IMPORTANT pour clés API)
+.env
+
+# Android
+/android/.gradle/
+/android/local.properties
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Flutter plugins
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Obfuscation / symbols
+app.*.symbols
+app.*.map.json
